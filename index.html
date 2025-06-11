@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@200;300;400;500;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <title>مركز الألعاب 🎮</title>
+  </head>
+  <body>
+    <!-- navbar-->
+    <nav class="nav">
+      <div>
+        <a href="https://uoaleppo.net/" target="_blank">
+          <img src="assets/imgs/logo.png" class="logo" alt="شعار" />
+        </a>
+      </div>
+
+      <div class="tabs">
+        <a href="pages/about.html">عنا</a>
+        <a href="pages/results.html">الاحصائيات</a>
+        <a href="index.html" class="active">الرئيسية</a>
+      </div>
+
+      <div>
+        <a href="index.html">
+          <img
+            src="assets/imgs/game center.png"
+            class="game-center-logo"
+            alt="مركز الألعاب"
+          />
+        </a>
+      </div>
+    </nav>
+
+    <main class="hero-section">
+      <div id="hero-content" class="hero-content">
+        <h1 class="hero-title">مرحباً بك في مركز الألعاب</h1>
+        <p class="hero-subtitle">أدخل اسمك لبدء رحلة الألعاب</p>
+
+        <!-- name input box-->
+        <div class="name-input-container">
+          <form id="nameForm" class="name-form">
+            <div class="input-wrapper">
+              <input
+                class="name-input"
+                type="text"
+                id="playerName"
+                name="playerName"
+                placeholder="ما هو اسمك؟"
+                required
+                dir="rtl"
+              />
+              <button type="submit" class="submit-btn">
+                <span>ابدأ اللعب</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- user play times -->
+        <div class="stats-container">
+          <div class="stat-item">
+            <span class="stat-label">عدد مرات اللعب</span>
+            <span class="stat-value" id="totalPlays">0</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-label">الإجابات الصحيحة</span>
+            <span class="stat-value" id="totalCorrect">0</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-label">الإجابات الخاطئة</span>
+            <span class="stat-value" id="totalWrong">0</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="question-container">
+        <div class="question-box">
+          <!-- timer -->
+          <div class="timer-container">
+            <img
+              src="assets/imgs/stopwatch.png"
+              alt="Stopwatch Icon"
+              class="timer-icon"
+            />
+            <span class="timer-label">الوقت المتبقي</span>
+            <span class="timer-value" id="timer">60</span>
+          </div>
+
+          <!-- question box -->
+          <h2 class="question-title"></h2>
+
+          <div class="answers-list">
+            <label class="answer-option">
+              <input required type="radio" name="answer" value="0" />
+              <span class="answer-text"></span>
+            </label>
+            <label class="answer-option">
+              <input required type="radio" name="answer" value="1" />
+              <span class="answer-text"></span>
+            </label>
+            <label class="answer-option">
+              <input required type="radio" name="answer" value="2" />
+              <span class="answer-text"></span>
+            </label>
+            <label class="answer-option">
+              <input required type="radio" name="answer" value="3" />
+              <span class="answer-text"></span>
+            </label>
+          </div>
+          <div class="navigation-buttons">
+            <button class="nav-btn prev-btn">السابق</button>
+            <button class="nav-btn next-btn">التالي</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- shapes in background -->
+      <div class="hero-decoration">
+        <div class="floating-shape shape1"></div>
+        <div class="floating-shape shape2"></div>
+        <div class="floating-shape shape3"></div>
+      </div>
+    </main>
+
+    <script type="module" src="index.js"></script>
+  </body>
+</html>

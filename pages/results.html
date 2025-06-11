@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@200;300;400;500;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+    <title>الاحصائيات</title>
+  </head>
+  <body>
+    <nav class="nav">
+      <div>
+        <img src="../assets/imgs/logo.png" class="logo" alt="شعار" />
+      </div>
+
+      <div class="tabs">
+        <a href="about.html">عنا</a>
+        <a href="results.html" class="active">الاحصائيات</a>
+        <a href="../index.html">الرئيسية</a>
+      </div>
+      <div>
+        <a href="../index.html">
+          <img
+            src="../assets/imgs/game center.png"
+            class="game-center-logo"
+            alt="مركز الألعاب"
+          />
+        </a>
+      </div>
+    </nav>
+
+    <div class="results-hero">
+      <h1 class="results-title">نتائج اللعبة</h1>
+      <div class="results-table-container">
+        <table class="results-table">
+          <thead>
+            <tr>
+              <th>اللاعب</th>
+              <th>الاجابات الصحيحة</th>
+              <th>الاجابات الخاطئة</th>
+              <th>التوقيت</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div class="buttons-container">
+        <button class="play-again-btn">اللعب مجددا</button>
+        <button class="delete-btn">حذف النتائج</button>
+      </div>
+
+      <div class="hero-decoration">
+        <div class="floating-shape shape1"></div>
+        <div class="floating-shape shape2"></div>
+        <div class="floating-shape shape3"></div>
+      </div>
+    </div>
+    <script type="module" src="../index.js"></script>
+  </body>
+</html>
