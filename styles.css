@@ -590,6 +590,7 @@ a:hover {
   justify-content: center;
 }
 
+.project-description,
 .supervision,
 .students {
   margin-bottom: 1.5rem;
@@ -609,6 +610,7 @@ a:hover {
   box-shadow: 0 0 10px rgba(59, 130, 246, 0.3);
 }
 
+.project-description h2,
 .supervision h2,
 .students h2 {
   color: #04bfbf;
