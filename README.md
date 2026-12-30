@@ -21,6 +21,6 @@
 - الأسئلة بملف `data/index.js`
 - اللعبة بملف `index.js`
 
-HTML و CSS و JavaScript بدون مكتبات.
+مبني بـ HTML و CSS و JavaScript بدون مكتبات.
 
 </div>
